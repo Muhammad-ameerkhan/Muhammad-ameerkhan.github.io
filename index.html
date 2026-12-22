@@ -18,7 +18,7 @@
 </head>
 <body>
 <h1>Privacy Policy — Attendance &amp; Results Register</h1>
-<p class="effective">Effective date: 21 December 2026</p>
+<p class="effective">Effective date: 22 December 2026</p>
 
 <p>Attendance &amp; Results Register (&quot;the app&quot;) is a free attendance and results app for teachers, supported by ads. Attendance marking and results work offline, and logging in is optional. A teacher who chooses to log in with an email address can submit attendance and results reports through Supabase so that they can be viewed in a Principal Dashboard. This policy explains what information stays on the teacher's device, what is submitted when the optional report feature is used, and what the advertising SDK handles.</p>
 
@@ -43,7 +43,10 @@
   <li><strong>Purpose.</strong> Submitted reports are used to make class attendance and results available in the Principal Dashboard for the institution's principal or other authorised institution leadership, and to operate, maintain and secure that service. Submitted report information is not sold and is not used for advertising.</li>
 </ul>
 
-<h2>3. Advertising (Google AdMob)</h2>
+<h3>Principal reminder notifications (optional online login)</h3>
+<p>If a teacher signs in to an institution, the app registers a Firebase Cloud Messaging (FCM) notification token for that teacher's phone. The token is stored with the teacher's account in our Supabase database and is used only to deliver Principal reminder notifications to that phone, including when the app is closed. The notification itself contains no student, parent, attendance or marks information. The token is sent over an encrypted connection, is not used for advertising, and is removed when the teacher signs out or deletes the account. Teachers who do not sign in do not register a notification token, and attendance and results continue to work offline.</p> 
+  
+  <h2>3. Advertising (Google AdMob)</h2>
 <p>The app is free and shows ads through Google AdMob (Google Mobile Ads SDK). To load and measure ads, Google's SDK may collect and share with Google:</p>
 <ul>
   <li>Device or other identifiers, including the Android advertising ID</li>
